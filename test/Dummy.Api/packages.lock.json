@@ -4,11 +4,11 @@
     "net10.0": {
       "Asp.Versioning.Mvc.ApiExplorer": {
         "type": "Direct",
-        "requested": "[10.0.0, )",
-        "resolved": "10.0.0",
-        "contentHash": "H54UOpRoc4RmhQ4RA2lzDz43a/hAu/JN19Yyy/DNmH4XlRxhemfhifJyh9BaXNJOtGa2Dnu2xEeP4VSiTdUdAg==",
+        "requested": "[10.2.3, )",
+        "resolved": "10.2.3",
+        "contentHash": "5muP5xkPj7lu7HKX6oBbfnLa36iUjxv24UPBmEOeVb0VdxwDwqub29jX7IA/uFWiKRwBz8r372JlKAqoTXZu0Q==",
         "dependencies": {
-          "Asp.Versioning.Mvc": "10.0.0"
+          "Asp.Versioning.Mvc": "10.2.2"
         }
       },
       "Be.Vlaanderen.Basisregisters.AspNetCore.Mvc.Formatters.Json": {
@@ -53,23 +53,23 @@
       },
       "Asp.Versioning.Abstractions": {
         "type": "Transitive",
-        "resolved": "10.0.0",
-        "contentHash": "cMRE5nvNMfBgfkb0XFWst/7UtyXCjoAXnV0L4Scx4P9fcf0idgrj1Z0c+3ylsy01K4cOib7dKhCBfpg5z3r0Kg=="
+        "resolved": "10.2.1",
+        "contentHash": "jMBztsVim+rYVrkNY23dMuOjTGXGQ9+je1xb3i17KgUof7OcBZtMMDduEWoCQ52SpTlYqKsuzgJyUMCMOFCBfg=="
       },
       "Asp.Versioning.Http": {
         "type": "Transitive",
-        "resolved": "10.0.0",
-        "contentHash": "xmNm9FM2d20NKy7i1osEQysf7pJ4iJjWnM6e8CoeIhUREqG8nugsfC82pGpmzlatjAJL5T52ieSpyW+GFdSsSQ==",
+        "resolved": "10.2.4",
+        "contentHash": "GLeqjVEzXKUW2gVQ8wwOgWwSDgEMaXg2uQFlMJ8F7tHbEe+Yks6GsXHn1KQlTFssfzkIqnt71Hkh++repKSpZA==",
         "dependencies": {
-          "Asp.Versioning.Abstractions": "10.0.0"
+          "Asp.Versioning.Abstractions": "10.2.1"
         }
       },
       "Asp.Versioning.Mvc": {
         "type": "Transitive",
-        "resolved": "10.0.0",
-        "contentHash": "W0wZ+0uZ0UK4KstjvEkNBZ0xxhBmxunwNg8582SVyyW7txQmSXibtm8fC4o82LaemPquYskms67bIbJOSrnlug==",
+        "resolved": "10.2.2",
+        "contentHash": "NXbWBvoWqPRUBtriZqKAFcsojjmHzwB96SR7hMv7N8L2Ul3aPsr5XvL499+UvxpWxh+FXiGBcG6LlJ+uCiJl1A==",
         "dependencies": {
-          "Asp.Versioning.Http": "10.0.0"
+          "Asp.Versioning.Http": "10.2.4"
         }
       },
       "Be.Vlaanderen.Basisregisters.Converters.TrimString": {
@@ -212,7 +212,7 @@
       "be.vlaanderen.basisregisters.aspnetcore.swagger": {
         "type": "Project",
         "dependencies": {
-          "Asp.Versioning.Mvc.ApiExplorer": "[10.0.0, )",
+          "Asp.Versioning.Mvc.ApiExplorer": "[10.2.3, )",
           "Swashbuckle.AspNetCore": "[10.2.1, )",
           "Swashbuckle.AspNetCore.Annotations": "[10.2.1, )",
           "Swashbuckle.AspNetCore.Filters": "[10.0.1, )",
@@ -225,7 +225,7 @@
       "be.vlaanderen.basisregisters.aspnetcore.swagger.redoc": {
         "type": "Project",
         "dependencies": {
-          "Asp.Versioning.Mvc.ApiExplorer": "[10.0.0, )",
+          "Asp.Versioning.Mvc.ApiExplorer": "[10.2.3, )",
           "Be.Vlaanderen.Basisregisters.AspNetCore.Swagger": "[1.0.0, )",
           "Microsoft.Extensions.FileProviders.Embedded": "[10.0.8, )",
           "NJsonSchema.CodeGeneration.CSharp": "[11.6.1, )",
